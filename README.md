@@ -30,20 +30,16 @@ Outside work I build things that scratch my own itch, like a trading bot with a 
   <source media="(prefers-color-scheme: dark)" srcset="./assets/p-monitoring-dark.svg">
   <img src="./assets/p-monitoring-light.svg" width="49%" alt="Real-time monitoring platform. Maps you can measure, camera feeds you can pan, tilt and zoom, and live alerts. I led the V2 UI for an Australian client. Built with Vue, Nuxt, TypeScript, Pinia, Google Maps API.">
 </picture>
-<a href="https://github.com/andyanunciacion/auto-crypto-trading">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/p-trading-dark.svg">
   <img src="./assets/p-trading-light.svg" width="49%" alt="Trading bot with a big red button. Bots switch strategy when the market changes mood, a risk manager checks every order, and one click stops everything. Still cooking. Built with Next.js, FastAPI, TimescaleDB, Redis, WebSockets.">
 </picture>
-</a>
 </p>
 <p>
-<a href="https://github.com/andyanunciacion/inv-helper-ui">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/p-inventory-dark.svg">
   <img src="./assets/p-inventory-light.svg" width="49%" alt="The receipt-reading inventory app. Snap a delivery receipt, OCR does the typing, and the app points out the maths that doesn't add up. Used by real supermarket staff. Built with Next.js, Express, Supabase, Cloud Vision, PWA.">
 </picture>
-</a>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/p-coop-dark.svg">
   <img src="./assets/p-coop-light.svg" width="49%" alt="Co-op loans, as a service. Every new cooperative gets its own database and subdomain, set up automatically. Three roles keep everyone in their lane. Built with Laravel, Vue, Inertia.js, MySQL, Docker.">
